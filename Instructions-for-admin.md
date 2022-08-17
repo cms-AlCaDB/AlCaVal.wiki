@@ -2,7 +2,7 @@
 Development: 
 * Manage owner/admins: https://webservices-portal.web.cern.ch/paas/alcaval-dev
 * Openshift resources: https://paas.cern.ch/k8s/cluster/projects/alcaval-dev
-* People with manager role: [managers](https://alcaval-dev.web.cern.ch)
+* People with manager role: [managers](https://groups-portal.web.cern.ch/group/08da3ca6-f490-4cc0-8f64-9fa3fe16ba8a/details)
 
 Production:
 * Manage owner/admins: https://webservices-portal.web.cern.ch/paas/alcaval
