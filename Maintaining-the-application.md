@@ -7,6 +7,9 @@ To create new workflow follow these steps:
 2. [alcaval_steps.py](https://github.com/cms-AlCaDB/AlCaWorkflows/blob/main/alcaval_steps.py): Add new cmsDriver configuration from here
 3. This repo is fetched by `alcauser` service account at this location: `$HOME/private/AlCaWorkflows/`. If it is not fetched automatically then do that by logging into `alcauser` account.
 
-**NOTE**: 
+**NOTE to editors**: 
 * Workflow ID should be unique real number. ALCAVAL does not differentiate between 6.10 and 6.1, so keep that in mind and avoid 0 at the end. 
-* Also keep key of a steps object unique.
+* Also keep key of a steps object(from `alcaval_steps.py`) unique.
+* Convention is to keep workflow ids ending with odd number for HLT condition (e.g. 6.13, 6.15 etc) and workflow ids ending with even number for Prompt/Express conditions(e.g. 6.14, 6.16 etc)
+
+## 
