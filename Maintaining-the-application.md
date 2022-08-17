@@ -1,0 +1,12 @@
+## Workflow IDs for alca matrix
+Workflow ID for `alca` matrix(term used for list of cmsDriver configurations) will be available at [AlCaWorkflows](https://github.com/cms-AlCaDB/AlCaWorkflows) repository.
+
+### Adding new workflows
+To create new workflow follow these steps:
+1. [relval_alca.py](https://github.com/cms-AlCaDB/AlCaWorkflows/blob/main/relval_alca.py): Add new workflow ID from here
+2. [alcaval_steps.py](https://github.com/cms-AlCaDB/AlCaWorkflows/blob/main/alcaval_steps.py): Add new cmsDriver configuration from here
+3. This repo is fetched by `alcauser` service account at this location: `$HOME/private/AlCaWorkflows/`. If it is not fetched automatically then do that by logging into `alcauser` account.
+
+**NOTE**: 
+* Workflow ID should be unique real number. ALCAVAL does not differentiate between 6.10 and 6.1, so keep that in mind and avoid 0 at the end. 
+* Also keep key of a steps object unique.
