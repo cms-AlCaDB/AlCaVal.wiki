@@ -2,12 +2,14 @@
 Development: 
 * Manage owner/admins: https://webservices-portal.web.cern.ch/paas/alcaval-dev
 * Openshift resources: https://paas.cern.ch/k8s/cluster/projects/alcaval-dev
-* People with manager role: [managers](https://groups-portal.web.cern.ch/group/08da3ca6-f490-4cc0-8f64-9fa3fe16ba8a/details)
+* People with manager role: [alcaval-dev-managers](https://groups-portal.web.cern.ch/group/08da3ca6-f490-4cc0-8f64-9fa3fe16ba8a/details)
+* Admin group: [alcaval-admin-group](https://groups-portal.web.cern.ch/group/08da80ee-d4d4-4b2d-8993-0f6da1ba7a77/details)
 
 Production:
 * Manage owner/admins: https://webservices-portal.web.cern.ch/paas/alcaval
 * Openshift resources: https://paas.cern.ch/k8s/cluster/projects/alcaval
-* People with manager role: [managers](https://groups-portal.web.cern.ch/group/08da31b7-6d3f-4bee-8805-2b063da524cf/details)
+* People with manager role: [alcaval-managers](https://groups-portal.web.cern.ch/group/08da31b7-6d3f-4bee-8805-2b063da524cf/details)
+* Admin group: [alcaval-admin-group](https://groups-portal.web.cern.ch/group/08da80ee-d4d4-4b2d-8993-0f6da1ba7a77/details)
 
 ## Secrets
 Sensitive data provided to the application via secrets and it can be modified from here: \
