@@ -1,10 +1,14 @@
 ## SSH nodes
 Some snippets which require to run `cvmfs` scripts are executed at SSH nodes(of `alcauser` service account). For example:
 * Fetching cmsDriver configuration of given workflow ID which require to load [some scripts from cmssw](https://github.com/cms-sw/cmssw/tree/master/Configuration/PyReleaseValidation)
-* Creating configuration files from cmsDriver commands(like [this](https://alcaval.web.cern.ch/api/relvals/get_cmsdriver/CMSSW_12_4_6__JERC-HLTNew-JetMETRun2022C-00004))
+* Creating and uploading configuration files from cmsDriver commands(like [this](https://alcaval.web.cern.ch/api/relvals/get_cmsdriver/CMSSW_12_4_6__JERC-HLTNew-JetMETRun2022C-00004))
 * Submitting dqm plots for [comparison](https://alcaval.web.cern.ch/dqm/compare)
 
 Submission threads and queues are accessible to https://alcaval.web.cern.ch/dashboard
+### Work areas of the ssh threads
+* Production: `$HOME/relval_submission`
+* Development: `$HOME/relval_dev_submission`
+* DQM comparison: `$WORK/dqm_comparison_submission`
 
 ## Workflow IDs for alca matrix
 Workflow ID for `alca` matrix(term used for list of cmsDriver configurations) will be available at [AlCaWorkflows](https://github.com/cms-AlCaDB/AlCaWorkflows) repository.
