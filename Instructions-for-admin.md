@@ -27,3 +27,11 @@ This is because it is triggered by web-hooks. In case web-hooks are not function
 Prod: https://paas.cern.ch/k8s/ns/alcaval/buildconfigs/alcaval \
 Dev: https://paas.cern.ch/k8s/ns/alcaval-dev/buildconfigs/alcaval-dev \
 Click on `Actions` -> `Start build` to restart the build manually.
+
+
+## Refresh the application
+Whenever you find application not performing as expected. You can quickly reset currently running pod from here:
+
+https://paas.cern.ch/k8s/ns/alcaval/deploymentconfigs/alcaval
+
+Scale down pod count to 0 then again scale up count to 1. This will create fresh instance which might help you resolving unexpected behavior. Note that this does not fetch any data from GitHub repo. 
