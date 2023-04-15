@@ -6,8 +6,8 @@ Some snippets which require to run `cvmfs` scripts are executed at SSH nodes(of 
 
 Submission threads and queues are accessible to https://alcaval.web.cern.ch/dashboard
 ### Work areas of the ssh threads
-* Production: `$HOME/relval_submission`
-* Development: `$HOME/relval_dev_submission`
+* Production: `$WORK/relval_submission`
+* Development: `$WORK/relval_dev_submission`
 * DQM comparison: `$WORK/dqm_comparison_submission`
 
 ## Workflow IDs for alca matrix
@@ -17,7 +17,7 @@ Workflow ID for `alca` matrix(term used for list of cmsDriver configurations) wi
 To create new workflow follow these steps:
 1. [relval_alca.py](https://github.com/cms-AlCaDB/AlCaWorkflows/blob/main/relval_alca.py): Add new workflow ID from here
 2. [alcaval_steps.py](https://github.com/cms-AlCaDB/AlCaWorkflows/blob/main/alcaval_steps.py): Add new cmsDriver configuration from here
-3. This repo is fetched by `alcauser` service account at this location: `$HOME/private/AlCaWorkflows/`. If it is not fetched automatically then do that by logging into `alcauser` account.
+3. This repo is fetched by `alcauser` service account at this location: `$HOME/private/AlCaWorkflows/`. If it is not fetched automatically then do that by logging into `alcauser` account. Do it using `git pull`
 
 **NOTE to editors**: 
 * Workflow ID should be unique real number. ALCAVAL does not differentiate between 6.10 and 6.1, so keep that in mind and avoid 0 at the end. 
